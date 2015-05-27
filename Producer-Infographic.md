@@ -1,0 +1,1 @@
+[Click here for Producer Infographic](https://ayegow.dm2301.livefilestore.com/y2p_W3I8wISLEX1uIkyew1iroyDfHYckEzIfPINKKiqQ2qI1AwicxtMCVEH48m1B48sAObFKCqwLuivyQxEfjdcapcCeBn_ZhssGc33uh06JPQgB1AMzJbwJYMMJG-Mlrxy00LZLhcSZw7WyoNdSTm9j1lcQfIE93i6wcV9cMo5KiE/Producerinfographic.png?psid=1)
