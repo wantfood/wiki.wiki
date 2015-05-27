@@ -15,3 +15,5 @@
 
 [FDA Small Business Labeling Exemption](http://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm2006867.htm)
 
+#Label Claims
+[FDA Label Claims Guidelines](http://www.fda.gov/Food/IngredientsPackagingLabeling/LabelingNutrition/ucm2006873.htm)
