@@ -1,1 +1,1 @@
-![](https://ayegow.dm2301.livefilestore.com/y2pLg25mVUHk8bNtKbzJZ0Y1ExqEVa9ht1DA2tDItZ699LKzuPt8ev-h0zygDUZyrN-t6980HAK0Pt4T5qsGvLQR_deWCsBCOJ4WUj_MEngVzL9f7_tz5N-3YEG0_nRgxusNtlKpEcXdgu3NOahQBbrep7DJ72FtI1JBavYZb5s8D0/WantfoodInfographic.png)
+![](WantfoodInfographic.png)
