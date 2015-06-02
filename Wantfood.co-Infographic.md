@@ -1,1 +1,1 @@
-![](WantfoodInfographic.png)
+![](https://github.com/wantfood/wiki/blob/master/WantfoodInfographic.png?raw=true)
