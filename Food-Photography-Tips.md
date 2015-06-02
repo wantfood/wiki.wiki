@@ -5,3 +5,5 @@
 [15 Awesome Food Photography Tips](http://www.diyphotography.net/15-awesome-food-photography-tips/)
 
 [How to Photograph Food](http://www.bbcgoodfood.com/howto/guide/how-photograph-food)
+
+[Image Copyrights](http://www.stockphotorights.com/)
