@@ -6,4 +6,6 @@
 
 [How to Photograph Food](http://www.bbcgoodfood.com/howto/guide/how-photograph-food)
 
+##Copyrights
+
 [Image Copyrights](http://www.stockphotorights.com/)
