@@ -17,3 +17,13 @@
 
 #Label Claims
 [FDA Label Claims Guidelines](http://www.fda.gov/Food/IngredientsPackagingLabeling/LabelingNutrition/ucm2006873.htm)
+
+Food Labeling Guide September 1994; Revised April 2008
+Copies available from:
+Office of Nutrition, Labeling and Dietary Supplements
+HFS-800
+Center for Food Safety and Applied Nutrition
+Food and Drug Administration
+5100 Paint Branch Parkway
+College Park, MD 20740
+(Tel) 301-436-2373
