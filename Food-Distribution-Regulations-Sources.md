@@ -4,7 +4,7 @@
 [Forrager.com](http://forrager.com/laws/)
 
 #Starting a Small Food Business
-[Starting a Small Food Business - NY (but great info)](http://www.nyssbdc.org/resources/Publications/foodproducts.pdf)
+[Starting a Small Food Business - NY (but great info applicable to all)](http://www.nyssbdc.org/resources/Publications/foodproducts.pdf)
 
 [Smallfoodbiz.com](https://www.smallfoodbiz.com/)
 
