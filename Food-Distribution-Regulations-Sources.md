@@ -17,5 +17,7 @@
 
 [StateFoodSafety Online Food Handling Course](https://www.statefoodsafety.com/)
 
+[Free NYC Food Protection Course](http://www.nyc.gov/html/doh/html/services/hanyfood-online.shtml)
+
 #FDA
 [FDA Guidance & Regulations](http://www.fda.gov/Food/GuidanceRegulation/)
