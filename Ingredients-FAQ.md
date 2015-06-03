@@ -7,8 +7,8 @@
 [FDA Food Labeling Guide](http://www.fda.gov/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/ucm064880.htm)
 
 
-1. List all of your ingredients, starting with the largest quantity by weight
-2. If an ingredient contains 2 or more ingredients, include those ingredients in parentheses
+Ingredients must be listed "in descending order of predominance." That means whatever ingredient is used most in the recipe, by weight, is listed first. Then the ingredient that i used second most is listed, and so on. 
+
 
 
 ##FDA States:
@@ -19,6 +19,19 @@
 [FDA Ingredients, Additives and Coloring Overview](http://www.fda.gov/Food/IngredientsPackagingLabeling/FoodAdditivesIngredients/ucm094211.htm#qalabel)
 
 #Allergens
+Acording to federal law, you must clearly identify the allergens and potential allergens. If your product may contain an allergen, be sure to carefully read the allergen section in the FDA labeling regulations. You can list the allergens in one of the following two ways (on labels).
+1) You can add a line after the lsiting of ingredients that reads: "This product contains..." and name the allergens
+2) You can identify an allergen in parentehses after the name of that ingredient. Example "Apples, sugar, whey (from milk), cinnamon, and lecithin (from soy)."
+
+If you work in a facility that contains allergens, you should list potential allergens. You can write:
+- "Processed in a  facility that may contain.."
+- "Processed in a facility that contains..."
+- "Manufactured on equipment that is also used to manufacture products containing..."
+
 [FDA: Food Allergens - What you need to know PDF](http://www.fda.gov/downloads/Food/ResourcesForYou/Consumers/UCM220117.pdf)
 
 [FDA Food Allergies](http://www.fda.gov/Food/IngredientsPackagingLabeling/FoodAllergens/ucm079311.htm)
+
+##Other required Labeling
+Each individual label for your product must have the expiration date and the product's storage needs, such as:
+"Keep Refrigerated," "Refrigerate after opening," or "Keep Frozen."
