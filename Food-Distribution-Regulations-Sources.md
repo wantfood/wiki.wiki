@@ -15,5 +15,7 @@
 #Food Handling Certification
 [ServSafe Food Handling Course](http://www.servsafe.com/ss/FoodHandler/index.aspx)
 
+[StateFoodSafety Online Food Handling Course](https://www.statefoodsafety.com/)
+
 #FDA
 [FDA Guidance & Regulations](http://www.fda.gov/Food/GuidanceRegulation/)
