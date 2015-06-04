@@ -18,7 +18,7 @@ All major credit cards
 How much you pay is limited by how much you offer. The Wantfood.co system makes it possible to sell products for the lowest possible price. You will never pay more than your set offer, and sometimes you will even pay less!
 
 ###How does the pricing work?
-The price for each product in an order is determined by the Wantfood.co system which takes into account the cost and time to make the product, all materials, all shipping fees and the number of products requested.
+The price for each product in an order is determined by the Wantfood.co community. The system takes into account the cost and time to make the product, all materials, all shipping fees and the number of products requested by the community
 
 ###Will I pay more than other people?
 No. Every person pays the same amount per unit for an order.
