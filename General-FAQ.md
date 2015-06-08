@@ -47,6 +47,15 @@ Yes. You can change your offer at any time before the offer has been accepted. S
 ###How can I increase my chances of receiving this product?
 Increase your offer price and set your arrival date farther in the future. Remember, everyone in the same shipment pays the same price, so you won’t get ripped off.
 
+##Shipping
+###How does wantfood.co achieve free shipping?
+Wantfood.co cuts shipping costs by:
+*eliminating inventory maintenance
+*cutting out the middle man in shipping
+*creating group orders
+*consolidating product pick-up
+*optimizing delivery.
+
 ##Refunds
 
 ###Can I get a refund?
