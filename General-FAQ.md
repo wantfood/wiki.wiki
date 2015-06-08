@@ -29,6 +29,9 @@ No. Every person pays the same amount per unit for an order.
 
 ##Orders
 
+###Can I change my offer?
+Yes. You can change your offer at any time before the offer has been accepted. Simply return to the product page and enter a new offer. This will automatically cancel your previous offer.
+
 ###Can I cancel my order?
 Yes. You can cancel your order at any time before your order has been confirmed and payment has been made.
 
@@ -40,9 +43,6 @@ A message will be sent to the email address provided with the offer. We will fir
 
 ###How likely is it that I will receive this?
 It depends. If there is a popular item with a high track record of successful orders, you are more likely to receive the product. Remember, some products may not yet be available, but the more offers there are for these products, the more likely they will become available!
-
-###Can I change my offer?
-Yes. You can change your offer at any time before the offer has been accepted. Simply return to the product page and enter a new offer. This will automatically cancel your previous offer.
 
 ###How can I increase my chances of receiving this product?
 Increase your offer price and set your arrival date farther in the future. Remember, everyone in the same shipment pays the same price, so you won’t get ripped off.
