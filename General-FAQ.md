@@ -49,12 +49,12 @@ Increase your offer price and set your arrival date farther in the future. Remem
 
 ##Shipping
 ###How does wantfood.co achieve free shipping?
-Wantfood.co cuts shipping costs by:
-* eliminating inventory maintenance
-* cutting out the middle man in shipping
-* creating group orders
-* consolidating product pick-up
-* optimizing delivery.
+
+* Eliminating inventory maintenance
+* Cutting out the middle man in shipping
+* Creating group orders
+* Consolidating product pick-up
+* Optimizing delivery.
 
 ##Refunds
 
