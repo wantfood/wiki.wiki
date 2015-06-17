@@ -1,3 +1,5 @@
+Check the links below for some food photography tips
+
 [11 Quick Food Photography Tips to Make Mouth Watering Images](http://digital-photography-school.com/11-quick-food-photography-tips-to-make-mouth-watering-images/)
 
 [Serious Eats Guide to Food Photography](http://www.seriouseats.com/2015/03/beginners-guide-to-food-photography.html)
