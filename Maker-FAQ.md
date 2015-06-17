@@ -1,5 +1,5 @@
 #Our Vision
-wantfood.co aims to make your specialty food available to new customers and in new locations. Our system will save you money and time through:
+WantFood aims to make your specialty food available to new customers and in new locations. We want to do this while saving you time and money through:
 - Production through bulk ordering
 - Shipping
 - No credit card or payment fees
