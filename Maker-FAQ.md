@@ -35,6 +35,15 @@ You provide us public information used to create a product page (e.g. images and
 
 #Product Pages
 
+##What kind of products are good for WantFood?
+WantFood is great for many types of products. New products you want to gauge demand for, tried-and-true recipes you make at home, products you've been selling for years and want to expand.
+
+##What if my product is sold out?
+A wantfood.co product page is perfect if your product sells out frequently. The "want" button engages users and increases the chances you will make a sale in the future by notifying the user when your product is available.
+
+##What are the benefits of a wantfood.co product page?
+Product pages can compliment your current online presence, or provide a completely novel avenue for reaching new customers. Your wantfood.co product page is your own, it does not lead customers away from your product or try to introduce them to similar products.
+
 ##What happens when I submit the Product Submission Form?
 We will contact you within 24 hours confirming that we have received it. We will then be in contact with you as we develop your product page, making sure you are satisfied with it.
 
