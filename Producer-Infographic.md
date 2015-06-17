@@ -1,1 +1,0 @@
-![](https://github.com/wantfood/wiki/blob/master/Producerinfographic.png?raw=true)
