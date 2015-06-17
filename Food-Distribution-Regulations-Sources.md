@@ -1,8 +1,5 @@
 #Links
 
-#Laws By State
-[Forrager.com](http://forrager.com/laws/)
-
 #Starting a Small Food Business
 
 [U.S. Small Business Association Licenses](https://www.sba.gov/blogs/run-home-based-business-find-licenses-and-permits-you-need)
@@ -14,6 +11,9 @@
 [Northeast Center for Food Entrepreneurship](http://necfe.foodscience.cals.cornell.edu/)
 
 [Smallfoodbiz.com](https://www.smallfoodbiz.com/)
+
+#Cottage Food Laws By State
+[Forrager.com](http://forrager.com/laws/)
 
 #Food Handling Certification
 [ServSafe Food Handling Course](http://www.servsafe.com/ss/FoodHandler/index.aspx)
