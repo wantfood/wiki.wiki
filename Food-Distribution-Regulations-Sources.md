@@ -1,5 +1,3 @@
-#Links
-
 #Starting a Small Food Business
 
 [U.S. Small Business Association Licenses](https://www.sba.gov/blogs/run-home-based-business-find-licenses-and-permits-you-need)
