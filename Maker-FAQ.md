@@ -11,7 +11,7 @@ Summer 2015
 ##What is your home page?
 wantfood.co wants to place an emphasis on individual products. Each specialty food item is unique, we do not want to mash them all together on one page. For this reason, we are creating each product page separately for the time being.
 
-##Who do I contact with questions?
+##Whom do I contact with questions?
 Please contact me at any time at alandra@wantfood.co with any questions you have.
 
 #wantfood.co System
