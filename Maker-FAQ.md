@@ -1,3 +1,6 @@
+###Please submit new questions to alandra@wantfood.co
+###This page will be updated as new questions are submitted
+
 #Our Vision
 WantFood aims to make your specialty food available to new customers and in new locations. We want to do this while saving you time and money through:
 - Production through bulk ordering
